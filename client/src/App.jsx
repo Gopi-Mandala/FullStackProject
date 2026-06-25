@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import axios from 'axios'
-import './App.css'
+import { FetchApi } from './components/fetchApi';
 
 function App() {
   const [posts, setPosts] = useState([])
@@ -31,6 +31,7 @@ function App() {
             ))}
           </div>
         </div>
+          <FetchApi />
       </div>
     </>
   )
